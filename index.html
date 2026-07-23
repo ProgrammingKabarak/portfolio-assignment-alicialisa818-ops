@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alice Kamuru | Frontend Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="#top" class="nav__brand">ALICE KAMURU<span class="cursor">_</span></a>
+            <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+                 <span></span><span></span><span></span>
+            </button>
+            <nav class="nav__links" id="navlinks" aria-label="primary navigation">
+                    <a href="#about" data-close>About</a>
+                    <a href="#skills" data-close>Skills</a>
+                    <a href="#projects" data-close>Projects</a>
+                    <a href="#resume" data-close>Resume</a>
+                    <a href="#contact" data-close>Contact</a>
+                </nav>
+            </div>
+    </header>
+    <section class="hero" id="top">
+        <div class="hero__inner">
+            <div class="hero__photo">
+                <img src="profile.png" alt="Alice Kamuru profile photo" class="hero__avatar">
+            </div>
+            <div class="hero__text">
+                <p class="eyebrow" id="greeting">Hello, I'm Alice Kamuru!</p>
+                <h1 class="hero__name">A Frontend Developer</h1>
+                <p class="hero__tagline">I am a passionate frontend developer with a keen eye for detail and a love for creating beautiful, responsive, user-friendly websites. I specialize in HTML, CSS, and JavaScript and I'm studying networking and cybersecurity alongside it.</p>
+                <div class="hero__cta">
+                    <a href="#projects" class="btn btn--solid">view project</a>
+                    <a href="#resume" class="btn btn--ghost">View Resume</a>
+                </div>
+            </div>
+            <div class="terminal" id="terminal">
+                <div class="terminal__bar">
+                    <span class="dot dot--r"></span>
+                    <span class="dot dot--y"></span>
+                    <span class="dot dot--g"></span>
+                    <span class="terminal__title">alice@portfolio:~</span>
+                </div>
+                <div class="terminal__body" id="terminalBody">
+                    <div class="line line--pending"><span class="prompt">$</span> <span class="cmd" data-text="whoami"></span></div>
+                    <div class="out" id="out1"></div>
+                    <div class="line line--pending"><span class="prompt">$</span> <span class="cmd" data-text="cat focus.txt"></span></div>
+                    <div class="out" id="out2"></div>
+                    <div class="line line--pending"><span class="prompt">$</span> <span class="type-cursor">_</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ABOUT ME Section -->
+    <section class="about reveal" id="about">
+        <div class="section__inner about__grid">
+            <div class="about__copy">
+                <p class="eyebrow">About Me</p>
+                <h2 class="section__title">A little bit about me</h2>
+                <p> I am a student currently pursuing diploma in Information Technology at KABARAK University. I like building things for the web using HTML, CSS, and JavaScript. I also write VB.NET programs. I am still learning and improving my skills every day.</p>
+                <p> Before university, I went to UMOJA High School where I did my KCSE from 2020 to 2023.</p>
+                <p><strong>What I want to do next:</strong> I want to become a full-stack developer someday. Right now I am focusing on frontend because that is what I know best, but I am also interested in learning about databases and APIs.</p>
+                <p><strong>When I am not coding:</strong> I like reading novels, watching tech videos on YouTube, and practicing on Cisco Packet Tracer.</p>
+            </div>
+            <div class="about__facts" role="list">
+                <div class="fact" role="listitem"><span class="fact__key">location</span><span class="fact__val">Nakuru, Kenya</span></div>
+                <div class="fact" role="listitem"><span class="fact__key">program</span><span class="fact__val">Diploma in Information Technology</span></div>
+                <div class="fact" role="listitem"><span class="fact__key">focus</span><span class="fact__val">Web Development. Networking. Cloud computing</span></div>
+                <div class="fact" role="listitem"><span class="fact__key">status</span><span class="fact__val fact__val--live">Open to internships</span></div>
+            </div>
+        </div>
+    </section>
+    <!-- SKILLS Section -->
+    <section class="skills reveal" id="skills">
+        <div class="section__inner">
+            <p class="eyebrow">Skills</p>
+            <h2 class="section__title">My Skills</h2>
+            <div class="skills__grid">
+                <div class="skill-card">
+                    <h3>Web Development</h3>
+                      <ul>
+                        <li>HTML5 &amp; semantic markup</li>
+                        <li>CSS3 - Flexbox &amp; Grid </li>
+                        <li>JavaScript </li>
+                        <li>Responsive design &amp; cross-browser compatibility</li>
+                      </ul>
+                </div>
+                <div class="skill-card">
+                    <h3>Programming</h3>
+                    <ul>
+                        <li>VB.net programming</li>
+                        <li>Python programming</li>
+                        <li>Java programming</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3>System &amp; Networks</h3>
+                    <ul>
+                        <li>OS Scheduling &amp; process management</li>
+                        <li>Cisco Packet Tracer</li>
+                        <li>OSI model &amp; subnetting</li>
+                        <li>Understanding of TCP/IP protocols</li>
+                        <li>Git &amp; GitHub</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="skill-bars">
+                <div class="bar" data-level="85">
+                    <div class="bar__label"><span>HTML5</span><span class="bar__pct">85%</span></div>
+                    <div class="bar__track"><div class="bar__fill"></div></div>
+                </div>  
+                <div class="bar" data-level="80">
+                    <div class="bar__label"><span>CSS3</span><span class="bar__pct">80%</span></div>
+                    <div class="bar__track"><div class="bar__fill"></div></div>
+                </div> 
+                <div class="bar" data-level="75">
+                    <div class="bar__label"><span>JavaScript</span><span class="bar__pct">75%</span></div>
+                    <div class="bar__track"><div class="bar__fill"></div></div>
+                </div>
+                <div class="bar" data-level="70">
+                    <div class="bar__label"><span>VB.net</span><span class="bar__pct">70%</span></div>
+                    <div class="bar__track"><div class="bar__fill"></div></div>
+                </div>
+                <div class="bar" data-level="65">
+                    <div class="bar__label"><span>Python</span><span class="bar__pct">65%</span></div>
+                    <div class="bar__track"><div class="bar__fill"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- PROJECTS Section -->
+    <section class="projects reveal" id="projects">
+        <div class="section__inner">
+                <p class="eyebrow">Projects</p>
+                <h2 class="section__title">My Projects</h2>
+            <div class="filters">
+                <button class="filter-btn is-active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="forms">Forms</button>
+            </div>
+            <div class="projects__grid">
+                <article class="project-card" data-category="web">
+                    <img src="Food Menu.png" alt="Restaurant menu landing page screenshot" class="project-card__img">
+                    <div class="project-card__body">
+                        <h3>Restaurant Menu</h3>
+                        <p>A restaurant landing page I made for a class assignment. I used flexbox and CSS grid to make the layout. It works on mobile too. This was the first time I used media queries properly.</p>
+                        <div class="tags"><span>HTML</span><span>CSS Grid</span><span>Flexbox</span></div>
+                        <div class="project-card__links">
+                            <a href="https://github.com/ProgrammingKabarak/responsive-web-design-css-layouts-alicialisa818-ops" class="link" target="_blank" rel="noopener">GitHub &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web">
+                    <img src="Digital card image.png" alt="Digital business card project screenshot" class="project-card__img">
+                    <div class="project-card__body">
+                        <h3>Digital Business Card</h3>
+                        <p>A simple digital business card with my photo and contact details. This was my first assignment where I had to submit through GitHub. I learned how to structure a page with HTML and style it with CSS.</p>
+                        <div class="tags"><span>HTML</span><span>CSS</span></div>
+                        <div class="project-card__links">
+                            <a href="https://github.com/ProgrammingKabarak/assignment-1-the-digital-business-card-challenge-alicialisa818-ops" class="link" target="_blank" rel="noopener">GitHub &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="forms">
+                    <img src="Registration form.png" alt="Registration form project screenshot" class="project-card__img">
+                    <div class="project-card__body">
+                        <h3>Registration Form</h3>
+                        <p>An HTML form with name, email, and other fields. I learned how to use labels, inputs, and basic validation. I also made sure it works on smaller screens.</p>
+                        <div class="tags"><span>HTML Forms</span><span>Validation</span></div>
+                        <div class="project-card__links">
+                            <a href="https://github.com/ProgrammingKabarak/html-forms-alicialisa818-ops" class="link" target="_blank" rel="noopener">GitHub &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESUME Section -->
+    <section class="resume reveal" id="resume">
+        <div class="section__inner">
+            <p class="eyebrow">Resume</p>
+            <h2 class="section__title">My Resume/ CV</h2>
+            <div class="resume__download">
+                <p>Download my resume in PDF format:</p>
+                <a href="Alice Kamuru Resume.pdf" class="btn btn--solid" download>Download Resume</a>
+            </div>
+            <h3 class="resume__subhead">Education</h3>
+            <table class="resume-table">
+                <caption class="sr-only">Education history</caption>
+                <thead>
+                    <tr>
+                        <th>Institution</th>
+                        <th>Program</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>KABARAK University</td>
+                        <td>Diploma in Information Technology</td>
+                        <td>2026 - Present</td>
+                    </tr>
+                    <tr>
+                        <td>UMOJA High School</td>
+                        <td>Kenya Certificate of Secondary Education (KCSE)</td>
+                        <td>2020 - 2023</td>
+                    </tr>
+                </tbody>
+            </table>
+            <h3 class="resume__subhead">Certifications</h3>
+            <ul class="resume-list">
+                <li>I do not have any certifications yet. I am planning to get some in the future.</li>
+            </ul>
+            <h3 class="resume__subhead">Work Experience</h3>
+            <ul class="resume-list">
+                <li>I do not have any formal work experience yet. I am still a student.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- CONTACT Section -->
+    <section class="contact reveal" id="contact">
+        <div class="section__inner">
+            <div class="contact__grid">
+                <div>
+                    <p class="eyebrow">Contact</p>
+                    <h2 class="section__title">Get in Touch</h2>
+                    <p class="contact__sub">Feel free to reach out if you want to work together or if you have any questions.</p>
+                    <ul class="contact__list">
+                        <li>Email: <a href="mailto:alicialisa818@gmail.com">alicialisa818@gmail.com</a></li>
+                        <li><span>GitHub:</span> <a href="https://github.com/alicialisa818" target="_blank" rel="noopener">github.com/alicialisa818</a></li>
+                        <li><span>LinkedIn:</span> <a href="https://linkedin.com/in/alicia-lisa" target="_blank" rel="noopener">linkedin.com/in/alicia-lisa</a></li>
+                    </ul>
+                </div>
+                <form class="contact__form" id="contactForm" novalidate>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <span class="error-msg" id="nameError"></span>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error-msg" id="emailError"></span>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" required></textarea>
+                    <span class="error-msg" id="messageError"></span>
+                    <button type="submit" class="btn btn--solid">Send Message</button>
+                    <p class="contact__status" id="contactStatus" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FOOTER Section -->
+    <footer class="footer">
+        <div class="footer__inner">
+            <p>&copy; <span id="currentYear"></span> Alice Kamuru. All rights reserved.</p>
+            <ul class="footer__social">
+                <li><a href="https://github.com/alicialisa818" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a></li>
+                <li><a href="https://linkedin.com/in/alicia-lisa" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a></li>
+                <li><a href="#" aria-label="Twitter">Twitter</a></li>
+            </ul>
+        </div>
+    </footer>
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">&uarr;</button>
+    <script src="script.js"></script>
+</body>
+</html>
