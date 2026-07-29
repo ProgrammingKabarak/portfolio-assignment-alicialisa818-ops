@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f5f5;
+  font-family: "IBM Plex Sans", sans-serif;
+  line-height: 1.6;
+  color: #222;
+  padding: 2rem 1rem;
+}
+
+a {
+  color: #4FA69A;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.cv-page {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  padding: 2.5rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cv-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 3px solid #4FA69A;
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.cv-header-left h1 {
+  font-family: "Fraunces", serif;
+  font-size: 2rem;
+  color: #14202B;
+  margin-bottom: 0.25rem;
+}
+
+.cv-title {
+  font-family: "IBM Plex Mono", monospace;
+  color: #4FA69A;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.cv-header-right {
+  text-align: right;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.cv-header-right p {
+  margin-bottom: 0.2rem;
+}
+
+.cv-section {
+  margin-bottom: 1.5rem;
+}
+
+.cv-section h2 {
+  font-family: "Fraunces", serif;
+  font-size: 1.15rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #4FA69A;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 0.4rem;
+  margin-bottom: 0.75rem;
+}
+
+.cv-section p {
+  font-size: 0.92rem;
+  color: #333;
+}
+
+.cv-entry {
+  margin-bottom: 0.75rem;
+}
+
+.cv-entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.cv-entry-header h3 {
+  font-family: "Fraunces", serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #14202B;
+}
+
+.cv-date {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.8rem;
+  color: #888;
+  white-space: nowrap;
+}
+
+.cv-institution {
+  font-size: 0.88rem;
+  color: #555;
+  font-style: italic;
+}
+
+.cv-project-desc {
+  font-size: 0.88rem;
+  color: #555;
+  margin-top: 0.2rem;
+}
+
+.cv-skills {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.cv-skills h3 {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.85rem;
+  color: #4FA69A;
+  margin-bottom: 0.4rem;
+}
+
+.cv-skills ul {
+  list-style: none;
+}
+
+.cv-skills li {
+  font-size: 0.85rem;
+  color: #555;
+  padding: 0.2rem 0;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.cv-skills li::before {
+  content: "\2022";
+  color: #4FA69A;
+  position: absolute;
+  left: 0;
+}
+
+.cv-langs {
+  list-style: none;
+}
+
+.cv-langs li {
+  font-size: 0.88rem;
+  color: #555;
+  padding: 0.15rem 0;
+}
+
+.cv-more {
+  font-size: 0.85rem;
+  color: #555;
+  margin-top: 0.5rem;
+}
+
+.cv-footer {
+  border-top: 1px solid #ddd;
+  padding-top: 1rem;
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #888;
+}
+
+@media print {
+  body {
+    background: white;
+    padding: 0;
+  }
+  .cv-page {
+    box-shadow: none;
+    padding: 1.5rem;
+  }
+  .cv-skills {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .cv-header {
+    flex-direction: column;
+    text-align: center;
+  }
+  .cv-header-right {
+    text-align: center;
+    margin-top: 0.75rem;
+  }
+  .cv-skills {
+    grid-template-columns: 1fr;
+  }
+  .cv-entry-header {
+    flex-direction: column;
+  }
+}
